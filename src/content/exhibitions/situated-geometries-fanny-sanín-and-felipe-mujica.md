@@ -13,7 +13,7 @@ photos:
   - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010455/IMG_0467_vxlqiu.jpg
   - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010614/IMG_0454_r4dbvx.jpg
 ---
-**Opening Reception:** Monday November 30, 6-10pm
+
 
 *Situated Geometries* brings together artists Fanny Sanín (b. 1938) and Felipe Mujica (b. 1974) in an intergenerational dialogue that explores the enduring vitality of geometric abstraction and its capacity for continual reinvention.
 
