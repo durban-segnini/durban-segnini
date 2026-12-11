@@ -4,12 +4,18 @@ status: upcoming
 featured: true
 startingDate: 2026-11-30
 endingDate: 2027-03-12
-poster: https://res.cloudinary.com/dao1vqck0/image/upload/v1794510447/Untitled_Design_10_igokqa.jpg
+poster: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010062/IMG_0459_tzzux9.jpg
 press_release_pdf: https://res.cloudinary.com/dao1vqck0/image/upload/v1794510473/PRESS_RELEASE_Situate_Geometries_Fanny_Sanin_and_Felipe_Mujica.docx_1_mzvxms.pdf
 photos:
-  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1794510447/Untitled_Design_10_igokqa.jpg
+  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010062/IMG_0459_tzzux9.jpg
+  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010062/IMG_0465_nsiuup.jpg
+  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010185/IMG_0476_lvm8bm.jpg
+  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010455/IMG_0467_vxlqiu.jpg
+  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010614/IMG_0454_r4dbvx.jpg
+works:
+  - sanin-acrylic-no-1-hibf
 ---
-**Opening Reception:** Monday November 30, 6-10pm
+
 
 *Situated Geometries* brings together artists Fanny Sanín (b. 1938) and Felipe Mujica (b. 1974) in an intergenerational dialogue that explores the enduring vitality of geometric abstraction and its capacity for continual reinvention.
 
