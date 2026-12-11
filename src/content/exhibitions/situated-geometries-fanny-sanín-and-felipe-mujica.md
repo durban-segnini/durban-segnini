@@ -12,6 +12,8 @@ photos:
   - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010185/IMG_0476_lvm8bm.jpg
   - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010455/IMG_0467_vxlqiu.jpg
   - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010614/IMG_0454_r4dbvx.jpg
+works:
+  - sanin-acrylic-no-1-hibf
 ---
 
 
