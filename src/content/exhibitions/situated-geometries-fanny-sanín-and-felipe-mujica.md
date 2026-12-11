@@ -4,10 +4,11 @@ status: upcoming
 featured: true
 startingDate: 2026-11-30
 endingDate: 2027-03-12
-poster: https://res.cloudinary.com/dao1vqck0/image/upload/v1794510447/Untitled_Design_10_igokqa.jpg
+poster: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010062/IMG_0459_tzzux9.jpg
 press_release_pdf: https://res.cloudinary.com/dao1vqck0/image/upload/v1794510473/PRESS_RELEASE_Situate_Geometries_Fanny_Sanin_and_Felipe_Mujica.docx_1_mzvxms.pdf
 photos:
-  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1794510447/Untitled_Design_10_igokqa.jpg
+  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010062/IMG_0459_tzzux9.jpg
+  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010062/IMG_0465_nsiuup.jpg
 ---
 **Opening Reception:** Monday November 30, 6-10pm
 
