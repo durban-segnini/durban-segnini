@@ -9,6 +9,8 @@ press_release_pdf: https://res.cloudinary.com/dao1vqck0/image/upload/v1794510473
 photos:
   - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010062/IMG_0459_tzzux9.jpg
   - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010062/IMG_0465_nsiuup.jpg
+  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010185/IMG_0476_lvm8bm.jpg
+  - image: https://res.cloudinary.com/dao1vqck0/image/upload/v1797010455/IMG_0467_vxlqiu.jpg
 ---
 **Opening Reception:** Monday November 30, 6-10pm
 
